@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+  color: #333;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  margin-bottom: 20px;
+}
+
+#uploadForm {
+  margin-bottom: 20px;
+}
+
+.uploadBtn, button {
+  background: #4CAF50;
+  color: #fff;
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.uploadBtn:hover, button:hover {
+  background: #45a049;
+}
+
+.clearBtn {
+  background: #b71c1c;
+}
+
+.clearBtn:hover {
+  background: #e53935;
+}
+
+#gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.image-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 10px;
+  transition: transform 0.3s;
+}
+
+.image-card:hover {
+  transform: scale(1.05);
+}
+
+.image-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.image-actions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.image-actions button {
+  padding: 5px 8px;
+  font-size: 14px;
+  border-radius: 5px;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 14px;
+  color: #555;
+}

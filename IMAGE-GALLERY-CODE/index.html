@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📸 My Responsive Image Gallery</h1>
+  </header>
+
+  <main>
+    <div id="uploadForm">
+      <input type="file" id="imageUpload" accept="image/*" multiple hidden>
+      <label for="imageUpload" class="uploadBtn">Choose Images</label>
+      <button onclick="document.getElementById('imageUpload').click()">Upload</button>
+      <button id="clearGalleryBtn" class="clearBtn">Clear Gallery</button>
+    </div>
+
+    <div id="gallery"></div>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ by Odujoko Favour Oluwapelumi</p>
+  </footer>
+
+  <script src="script2.js"></script>
+</body>
+</html>
